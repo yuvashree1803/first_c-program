@@ -1,0 +1,5 @@
+14 69
+Alex age = 9
+Bob age = 4
+
+Process returned 0 (0x0)   execution time : 8.974 s
