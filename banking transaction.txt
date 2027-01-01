@@ -1,0 +1,11 @@
+1000
+3
+D 500
+W 200
+W 1500
+1500.00 1300.00 Declined
+Closing Balance: 1300.00
+Total Deposits: 500.00
+Total Withdrawals: 200.00
+
+Process returned 0 (0x0)   execution time : 27.887 s
