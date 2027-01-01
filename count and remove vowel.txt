@@ -1,0 +1,5 @@
+18 3
+Vowel count: 0
+String without vowels: 18 3
+
+Process returned 0 (0x0)   execution time : 3.930 s
